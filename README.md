@@ -1,9 +1,11 @@
-<h1 align="center">DIGITALGOAT</h1>
+<img width="1280" height="420" alt="digitalgoat" src="https://github.com/user-attachments/assets/3b3b2941-bc16-4ce6-9227-0ba672b56a9a" />
 
-<p align="center"><b>Independent digital product studio.</b><br>
+---
+
+<p align="left"><b>Independent digital product studio.</b><br>
 We design and build digital products, interfaces and interactive experiences, from the first idea to production.</p>
 
-<p align="center">
+<p align="left">
   <a href="https://digitalgoat.space">digitalgoat.space</a> ·
   <a href="https://x.com/digitalgoat_io">X</a> ·
   <a href="https://www.linkedin.com/company/digitalgoatspace/">LinkedIn</a> ·
@@ -42,7 +44,7 @@ Some of what we build, we share.
 
 ---
 
-<p align="center">
+<p align="left">
   Have a product in mind? <a href="https://digitalgoat.space/connect">digitalgoat.space/connect</a> ·
-  <a href="mailto:connect@digitalgoat.space">connect@digitalgoat.space</a>
+  Email: <a href="mailto:connect@digitalgoat.space">connect@digitalgoat.space</a>
 </p>
