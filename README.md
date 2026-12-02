@@ -1,7 +1,7 @@
 <h1 align="center">DIGITALGOAT</h1>
 
 <p align="center"><b>Independent digital product studio.</b><br>
-Interfaces, players, templates and AI products, designed and built in-house.</p>
+We design and build digital products, interfaces and interactive experiences, from the first idea to production.</p>
 
 <p align="center">
   <a href="https://digitalgoat.space">digitalgoat.space</a> ·
@@ -13,19 +13,36 @@ Interfaces, players, templates and AI products, designed and built in-house.</p>
 
 ---
 
+### Digital goods
+
+Ready-made products for teams and makers: UI kits, React, Tailwind and Framer templates,
+interactive components and design resources.
+
+### AI products
+
+Interfaces and tools built around AI, including **OBSIDIAN**, a dark-glass UI system for AI chat apps.
+
+### Solutions
+
+Product design, websites and platforms for startups and brands. Design and development under one
+roof, from Figma to production code.
+
+### Interactive & games
+
+Experimental interfaces, motion-rich experiences and browser games.
+
+---
+
 ### Open source
 
-**[ASTRO](https://github.com/digitalgoat-space/astro-player)**: a cinematic HUD video player for React,
-built on Video.js v10. Time Warp seeking, a floating mini player, six colour themes and full
-keyboard support.
+Some of what we build, we share.
 
-### What we build
+- **[ASTRO](https://github.com/digitalgoat-space/astro-player)**: a cinematic HUD video player for
+  React, built on Video.js v10.
 
-- **Digital products:** UI kits, React and Framer templates, interactive components
-- **AI products:** chat interfaces and AI-powered tools
-- **Interfaces for teams:** product design, websites and platforms, from Figma to production code
+---
 
-### Work with us
-
-Custom themes and features for ASTRO, or a product of your own:
-[digitalgoat.space/connect](https://digitalgoat.space/connect) · [connect@digitalgoat.space](mailto:connect@digitalgoat.space)
+<p align="center">
+  Have a product in mind? <a href="https://digitalgoat.space/connect">digitalgoat.space/connect</a> ·
+  <a href="mailto:connect@digitalgoat.space">connect@digitalgoat.space</a>
+</p>
